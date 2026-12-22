@@ -1,13 +1,20 @@
-# Remix: Fortress Command (NEXUS COMMAND // CORE)
+<div align="center">
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](#)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue.svg)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/React-19.0-61dafb.svg)](https://react.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-v4-38b2ac.svg)](https://tailwindcss.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Security Policy](https://img.shields.io/badge/Security-Policy-red.svg)](SECURITY.md)
+# ⛨ NEXUS COMMAND // CORE
 
-> **Fortress Command** is a next-generation offensive and defensive cybersecurity command center. It bridges tactical signals intelligence (SIGINT), electronic warfare (EW) forensics, static application security testing (SAST), social engineering simulations, malware heuristic analysis, and AI-driven command & control (C2) into a unified tactical workstation.
+**SECURITY WORKFLOWS · OPERATOR INTERFACE · DEFENSIVE ENGINEERING**
+
+[![CI](https://github.com/piyyy314/NEXUS-COMMAND-CORE/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/NEXUS-COMMAND-CORE/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a.svg?style=for-the-badge)](LICENSE)
+[![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![Vite 8](https://img.shields.io/badge/Vite-8-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
+[![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+
+*A browser-based command-center prototype for defensive security workflows, operator visualization, and controlled lab exercises.*
+
+**Scope:** simulated C2, SIGINT, phishing, malware, and EW modules are laboratory demonstrations—not production command infrastructure or authorization to test third-party systems.
+
+</div>
 
 ---
 
