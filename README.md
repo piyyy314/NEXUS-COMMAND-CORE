@@ -137,8 +137,8 @@ Modern cyber operations require seamless coordination between physical electroma
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/fortress-command.git
-   cd fortress-command
+   git clone https://github.com/piyyy314/NEXUS-COMMAND-CORE.git
+   cd NEXUS-COMMAND-CORE
    ```
 
 2. **Install dependencies**:
