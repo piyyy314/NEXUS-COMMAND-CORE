@@ -45,9 +45,9 @@
 
 ## Overview
 
-Modern cyber operations require seamless coordination between physical electromagnetic intelligence (RF/GNSS), digital network reconnaissance, application-layer vulnerability assessment, and behavioral malware analytics. 
+This browser application is a command-center prototype for defensive workflows and controlled lab exercises. Several panels generate AI-assisted summaries or synthetic telemetry; they are not connected to physical RF/GNSS equipment, endpoint agents, or a live packet-scanning engine by default. 
 
-**Fortress Command** consolidates these disciplines into an operator-centric terminal equipped with real-time AI reasoning, multi-model fallback resiliency, and secure cryptographic storage.
+**NEXUS Command Core** consolidates these demonstrations into an operator interface. AI responses require server-side Gemini configuration; fallback responses and sample telemetry are illustrative, not observed operational evidence.
 
 ```
                      +---------------------------------------+
@@ -77,51 +77,45 @@ Modern cyber operations require seamless coordination between physical electroma
 - Searchable tactical field manuals covering GPS spoofing indicators, electronic warfare protocols, counter-surveillance sweeps, SAST checklists, and phishing defense.
 - Direct copy-to-clipboard actions for tactical CLI commands (`netstat`, `lsof`, `rtl_power`, `exiftool`, `yara`, `semgrep`).
 
-### 3. Ghost Link C2 Terminal
-- AI command and control interface powered by Gemini with text-to-speech audio feedback.
-- Resilient session memory, payload validation, and automatic quota fallback routing.
+### 3. Ghost Link AI Operator Console (simulated)
+- AI chat and command-planning interface powered by Gemini when configured, with text-to-speech feedback.
+- This is not a command-and-control server: it does not enroll agents, deploy payloads, or execute remote commands. Quota fallback text is illustrative.
 
-### 4. SIGINT & Electronic Warfare (EW) Suite
-- **GPS Spoofing Diagnostics**: Discrepancy comparison between GPS coordinates and Wi-Fi/Cellular positioning, Horizontal Dilution of Precision (HDOP) alerting, satellite SNR uniformity detection, and live NMEA ($GPGGA, $GPRMC, $GPGSA) sentence analysis.
-- **Electronic Warfare (EW) & Jamming**: Real-time canvas SDR spectrum monitor, baseline noise floor tracking (-115 dBm normal to -45 dBm saturated), and interference signature profiling (Broadband Barrage, Comb Jamming, Continuous Wave Spot Jamming).
-- **Eavesdropping & Counter-Surveillance**: Network connection inspection (`netstat -ano` / `lsof -i`) for covert C2 beacons and physical RF spectrum sweeping (50MHz – 6GHz) for continuous or store-and-forward bugs.
+### 4. SIGINT & Electronic Warfare (EW) Simulation Lab
+- GPS/NMEA, SNR, RF noise-floor, jamming-pattern and connection-list panels use generated sample values or user-supplied text. They do not read a GNSS receiver, SDR, host socket table, or physical RF environment.
+- The canvas is an animation of selected scenarios, not a live spectrum analyzer. No RF transmission or jamming is performed.
 
-### 5. Network Recon & Port Scanner
-- IPv4 and IPv6 target destination verification.
-- Streaming intelligence synthesis with categorized finding filters: Ports, Services, Vulnerabilities (CVEs), Host Status, and Tactical Recommendations.
+### 5. AI Network Assessment (simulated)
+- Produces model-generated or fallback example reports for a supplied IP address. It does not open sockets, send probes, enumerate ports, or verify host reachability. Treat every port, service, and CVE in the output as unverified until independently measured.
 
-### 6. Static Source Auditor
-- Deep static application security testing (SAST) for logic flaws, injection vectors (SQLi, RCE, SSRF), and hardcoded secrets.
-- Supports JavaScript, TypeScript, Python, Go, Rust, and C++.
+### 6. AI-Assisted Source Review
+- Sends supplied source text to the configured AI model for review. This is not a deterministic SAST engine and does not execute code or guarantee detection of SQLi, RCE, SSRF, or secrets.
 
 ### 7. Phishing Simulation Lab
-- Generates targeted social engineering pretexts and simulated audit campaigns for authorized organizational security training.
-- Evaluates attack pretexts, delivery methods, and call-to-action vectors.
+- Generates training pretext and email drafts only. It does not send email, host credential-harvesting pages, collect credentials, or run campaigns.
 
-### 8. AI Malware Sandbox
-- Behavioral and heuristic evaluation of untrusted code snippets, execution chains, and Indicators of Compromise (IoCs).
-- Provides threat ratings (Low, Med, High, Critical) and mitigation countermeasures.
+### 8. AI Static Malware Review
+- Sends pasted text or code snippets to the AI model for a heuristic explanation. No sample is executed, detonated, instrumented, or isolated; this is not a malware sandbox or EDR engine.
 
 ### 9. Forensic Metadata X-Ray
 - Forensic artifact extraction across raw file headers, logs, email headers, and system telemetry blocks.
 - Identifies geolocation coordinates, software build footprints, and OpSec exposure risks.
 
 ### 10. Global Intel Recon (OSINT)
-- Dual-mode intelligence gathering featuring Google Search web grounding and Geospatial Maps reconnaissance with operator geolocation assistance.
+- AI-assisted research and map-oriented summaries. Live search depends on the configured provider; fallback reports and coordinates are synthetic and must not be treated as verified intelligence.
 
-### 11. Covert Identity Synthesis
-- Generates synthetic visual persona assets and mission profile avatars using AI image models.
+### 11. Synthetic Persona Art
+- Generates fictional visual persona assets and avatars; it does not create or verify real identities.
 
-### 12. Encrypted Tactical Storage Vault
-- Encrypted repository storing operative scan loot, reports, and audit logs.
-- Dual-mode support: Cloud Firestore database with role-based security rules or offline encrypted local storage sandbox.
+### 12. Report Storage
+- Stores generated reports in the configured Firebase/Firestore collection. Review Firestore rules and the actual client-side encryption implementation before treating this as a secure vault for sensitive evidence or secrets.
 - In-app markdown viewer modal with full clipboard copy and `.md` file export.
 
 ---
 
 ## Architecture & Tech Stack
 
-- **Frontend Core**: React 19, TypeScript 5.8, Vite 6
+- **Frontend Core**: React 19, TypeScript 5.8, Vite 8
 - **Styling & UI**: Tailwind CSS v4, Base UI, Lucide Icons, Motion
 - **AI Intelligence**: `@google/genai` TypeScript SDK
   - Primary General: `gemini-3.8-flash`
@@ -182,6 +176,18 @@ Modern cyber operations require seamless coordination between physical electroma
 | :--- | :--- | :--- |
 | `GEMINI_API_KEY` | Google Gemini API Key for neural synthesis and recon operations | Yes |
 | `APP_URL` | Public origin URL for self-referential links and callbacks | Optional |
+
+---
+
+## Simulation and Evidence Boundaries
+
+The following distinctions apply across the application:
+
+- AI-generated text is an analysis or illustrative response, not an independently verified observation.
+- Sample RF, GPS, connection, scan, malware, and C2 data are synthetic unless a named, tested hardware or data-source integration is explicitly connected.
+- The network scan panel does not perform active network probing. The malware panel does not execute samples. The phishing panel does not deliver messages.
+- Do not use generated fallback reports as evidence in an incident, compliance audit, or threat-intelligence submission.
+- Use only systems and data you are authorized to assess.
 
 ---
 
