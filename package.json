@@ -48,9 +48,6 @@
     "vite": "^8.3.8"
   },
   "overrides": {
-    "@grpc/grpc-js": "1.13.6",
-    "semver@^6.0.0": "6.3.2",
-    "websocket-driver": "0.8.3",
-    "ws@^8.0.0": "8.22.3"
+    "@grpc/grpc-js": "1.13.6"
   }
 }
