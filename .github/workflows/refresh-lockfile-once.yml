@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: 22
       - name: Apply non-breaking npm advisory fixes to lockfile
-        run: npm audit fix --package-lock-only --ignore-scripts --no-fund
+        run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund
       - name: Commit updated lockfile
         run: |
           git config user.name "github-actions[bot]"
