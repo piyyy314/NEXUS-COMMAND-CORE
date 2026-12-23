@@ -83,6 +83,9 @@ export function PhishingLab({ user }: { user: User | null }) {
 
   return (
     <div className="bento-card h-full max-w-6xl mx-auto w-full p-0 flex flex-col border-primary/20 bg-[#0A0A0B]">
+      <div role="note" className="mx-6 mt-4 rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-[10px] font-bold uppercase tracking-wider text-amber-300">
+        DRAFT GENERATION ONLY — no email is sent, no link is hosted, and no credentials are collected by this module.
+      </div>
       <div className="flex items-center justify-between px-6 py-4 border-b border-white/5 bg-secondary/20 shrink-0">
         <div className="flex items-center gap-3">
           <div className="p-2 bg-primary/10 rounded-lg">
